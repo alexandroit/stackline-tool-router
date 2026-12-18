@@ -1,3 +1,4 @@
+/* global AbortSignal, Buffer, fetch */
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {execFileSync, spawnSync} from 'node:child_process';
